@@ -1,1 +1,1 @@
-# EcoreMetamodelExtraction Wiki
+# EcoreMetamodelExtraction
