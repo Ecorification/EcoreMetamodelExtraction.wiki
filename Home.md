@@ -5,6 +5,18 @@ The project can be used in two different ways. One can use the project as an Ecl
 
 2. When working with the class EcoreMetamodelExtraction directly, it offers three simple methods to work with. The method getProperties() grants access to the instance of the class ExtractionProperties, which allows to configure the extraction process programmatically. This can also be done through editing the properties file before running the program. With the methods extractFrom() and extractAndSaveFrom() the metamodel extraction is started for a given IProject.
 
+## Extraction Table
+The extraction of different elements of the language Java is depicted in ExtractionTable. The left column contains the Java elements that gets extracted. The middle column contains the elements which are used to represent the extracted elements in the internal intermediate model. The right column contains the Ecore elements which are generated from the intermediate model.
+
+| Java model (implicit)    | Intermediate Model      | Ecore Metametamodel |
+| ------------------------ | ----------------------- | ------------------- |
+| Package                  | ExtractedPackage        | EPackage            |
+| Type                     | ExtractedType           | EClassifier         |
+| Class                    | ExtractedClass          | EClass              |
+| Interface                | ExtractedInterface      | EClass              |
+| Enum                     | ExtractedEnumeration    | EEnum               |
+| Enumeral                 | String                  | EEnumLiteral        |
+
 ## General Architecture
 Even though the EcoreMetamodelExtraction consists out of seven packages, the general architecture can be broken down to three parts: The project parser, the intermediate model and the metamodel generator. The parser analyzes a Java project using the JDT API and extracts all the information the implicit model of the Java code contains. With these information the parser then builds an intermediate model. The generator then uses the intermediate model to build an Ecore metamodel. The Ecore metamodel is build as a tree structure out of EObjects, with a root package as container of all the elements of the metamodel. The generator also has the ability to save the generated Ecore metamodel as an Ecore file. For this process, there are several different saving strategies available.
 
