@@ -8,6 +8,9 @@ The project can be used in two different ways. One can use the project as an Ecl
 ## General Architecture
 Even though the EcoreMetamodelExtraction consists out of seven packages, the general architecture can be broken down to three parts: The project parser, the intermediate model and the metamodel generator. The parser analyzes a Java project using the JDT API and extracts all the information the implicit model of the Java code contains. With these information the parser then builds an intermediate model. The generator then uses the intermediate model to build an Ecore metamodel. The Ecore metamodel is build as a tree structure out of EObjects, with a root package as container of all the elements of the metamodel. The generator also has the ability to save the generated Ecore metamodel as an Ecore file. For this process, there are several different saving strategies available.
 
+The whole extraction process is depicted in the following diagram:
+![EME process flow](https://www.lucidchart.com/publicSegments/view/ec7cd225-86fd-443a-b959-c9ab297b9ece/image.png)
+
 ## Package structure
 The projects main package eme contains five subpackages: parser, model, generator, properties and handler. The packages parser, model and generator contain the three key components which were explained before. The properties package contains the classes for the managment of the properties file. The package handler contains the main handler, which allows using the project as an plugin for the Eclipse IDE and offers a simple dialog for choosing an input project.
 
