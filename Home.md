@@ -1,4 +1,4 @@
-_**[Preamble]** This wiki contains three kind of information: How to use the project, how to work with the source code and general information about the architecture and the internal processes._
+_**[Preamble]** This wiki contains three kind of information: How to use the project, how to work with the source code of the project and general information about the architecture and the internal processes._
 
 ## Basic Use
 The project can be used in two different ways. One can use the project as an Eclipse Plugin through the `MainHandler` class, or address directly the main class `EcoreMetamodelExtraction`.
