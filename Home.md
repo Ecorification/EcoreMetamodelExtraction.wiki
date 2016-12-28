@@ -5,7 +5,7 @@ The project can be used in two different ways. One can use the project as an Ecl
 
 1. When using it as a plugin, a simple dialog allows choosing a Java project which is then used to extract a metamodel. The metamodel is saved with the saving strategy specified in the properties file.
 
-2. When working with the class `EcoreMetamodelExtraction` directly, it offers three simple methods to work with. The method `getProperties()` grants access to the instance of the class ExtractionProperties, which allows to configure the extraction process programmatically. This can also be done through editing the properties file before running the program. With the methods `extractFrom()` and `extractAndSaveFrom()` the metamodel extraction is started for a given `IProject`.
+2. When working with the class `EcoreMetamodelExtraction` directly, it offers three simple methods to work with. The method `getProperties()` grants access to the instance of the class ExtractionProperties, which allows to configure the extraction process programmatically (see [Properties](https://github.com/tsaglam/EcoreMetamodelExtraction/wiki/5.-Properties)). This can also be done through editing the properties file before running the program. With the methods `extractFrom()` and `extractAndSaveFrom()` the metamodel extraction is started for a given `IProject`.
 
 ## Extraction Table
 The extraction of different elements of the language Java is depicted in the extraction table. The left column contains the Java elements that gets extracted. The middle column contains the elements which are used to represent the extracted elements in the internal intermediate model. The right column contains the Ecore elements which are generated from the intermediate model.
