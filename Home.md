@@ -27,7 +27,7 @@ The whole extraction process is depicted in the following diagram:
 ![EME process flow](https://www.lucidchart.com/publicSegments/view/ec7cd225-86fd-443a-b959-c9ab297b9ece/image.png)
 
 ## Package structure
-The projects main package eme contains five subpackages: `parser`, `model`, `generator`, `properties` and `handler`. The packages `parser`, `model` and `generator` contain the three key components which were explained before. The `properties` package contains the classes for the managment of the properties file. The package `handler` contains the main handler, which allows using the project as an plugin for the Eclipse IDE and offers a simple dialog for choosing an input project.
+The projects main package `eme` contains five subpackages: `eme.parser`, `eme.model`, `eme.generator`, `eme.properties` and `eme.handler`. The packages `eme.parser`, `eme.model` and `eme.generator` contain the three key components which were explained before. The `eme.properties` package contains the classes for the managment of the properties file. The package `eme.handler` contains the main handler, which allows using the project as an plugin for the Eclipse IDE and offers a simple dialog for choosing an input project.
 
 To understand the different parts of the project, see the following pages: 
 
