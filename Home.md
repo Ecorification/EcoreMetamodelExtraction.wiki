@@ -8,7 +8,7 @@ The project can be used in two different ways. One can use the project as an Ecl
 2. When working with the class `EcoreMetamodelExtraction` directly, it offers three simple methods to work with. The method `getProperties()` grants access to the instance of the class ExtractionProperties, which allows to configure the extraction process programmatically (see [Properties](https://github.com/tsaglam/EcoreMetamodelExtraction/wiki/5.-Properties)). This can also be done through editing the properties file before running the program. With the methods `extractFrom()` and `extractAndSaveFrom()` the metamodel extraction is started for a given `IProject`.
 
 ## Extraction Table
-The extraction of different elements of the language Java is depicted in the extraction table. The left column contains the Java elements that gets extracted. The middle column contains the elements which are used to represent the extracted elements in the internal intermediate model. The right column contains the Ecore elements which are generated from the intermediate model.
+The extraction of different elements of the language Java is depicted in the extraction table. The left column contains the Java elements that get extracted. The middle column contains the elements which are used to represent the extracted elements in the internal intermediate model. The right column contains the Ecore elements which are generated from the intermediate model.
 
 | Java model (implicit)    | Intermediate Model      | Ecore Metametamodel |
 | ------------------------ | ----------------------- | ------------------- |
@@ -29,7 +29,7 @@ The whole extraction process is depicted in the following diagram:
 ![EME process flow](https://www.lucidchart.com/publicSegments/view/ec7cd225-86fd-443a-b959-c9ab297b9ece/image.png)
 
 ## Package structure
-The projects main package `eme` contains five subpackages: `eme.parser`, `eme.model`, `eme.generator`, `eme.properties` and `eme.handler`. The packages `eme.parser`, `eme.model` and `eme.generator` contain the three key components which were explained before. The `eme.properties` package contains the classes for the managment of the properties file. The package `eme.handler` contains the main handler, which allows using the project as an plugin for the Eclipse IDE and offers a simple dialog for choosing an input project.
+The projects main package `eme` contains five subpackages: `eme.parser`, `eme.model`, `eme.generator`, `eme.properties` and `eme.handler`. The packages `eme.parser`, `eme.model` and `eme.generator` contain the three key components which were explained before. The `eme.properties` package contains the classes for the management of the properties file. The package `eme.handler` contains the main handler, which allows using the project as a plugin for the Eclipse IDE and offers a simple dialog for choosing an input project.
 
 To understand the different parts of the project, see the following pages: 
 
