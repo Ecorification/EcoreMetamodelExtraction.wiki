@@ -20,7 +20,7 @@ The extraction of different elements of the language Java is depicted in the ext
 | Enumeral                  | String                  | EEnumLiteral        |
 | Attribute                 | ExtractedAttribute      | EAttribute          |
 | Method                    | ExtractedMethod         | EOperation          |
-| Method Parameter          | ExtractedVariable       | EParameter          |
+| Method Parameter          | ExtractedParameter      | EParameter          |
 | Method Return Type        | ExtractedDataType       | EClassifier         |
 | Method Throws Declaration | ExtractedDataType       | EClassifier         |
 
