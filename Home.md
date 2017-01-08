@@ -10,21 +10,22 @@ The project can be used in two different ways. One can use the project as an Ecl
 ## Extraction Table
 The extraction of different elements of the language Java is depicted in the extraction table. The left column contains the Java elements that get extracted. The middle column contains the elements which are used to represent the extracted elements in the internal intermediate model. The right column contains the Ecore elements which are generated from the intermediate model.
 
-| Java model (implicit)     | Intermediate Model      | Ecore Metametamodel |
-| ------------------------- | ----------------------- | ------------------- |
-| Package                   | ExtractedPackage        | EPackage            |
-| Type                      | ExtractedType           | EClassifier         |
-| Class                     | ExtractedClass          | EClass              |
-| Interface                 | ExtractedInterface      | EClass              |
-| Enum                      | ExtractedEnumeration    | EEnum               |
-| Enumeral                  | String                  | EEnumLiteral        |
-| Attribute                 | ExtractedAttribute      | EAttribute          |
-| Method                    | ExtractedMethod         | EOperation          |
-| Method Parameter          | ExtractedParameter      | EParameter          |
-| Method Return Type        | ExtractedDataType       | EClassifier         |
-| Method Throws Declaration | ExtractedDataType       | EClassifier         |
-| Generic Type Parameter    | ExtractedTypeParameter  | ETypeParameter      |
-| Type Parameter Bound      | ExtractedDataType       | EGenericType        |
+| Java model (implicit)     | Intermediate Model      | Ecore Metametamodel        |
+| ------------------------- | ----------------------- | -------------------------- |
+| Package                   | ExtractedPackage        | EPackage                   |
+| Type                      | ExtractedType           | EClassifier                |
+| Class                     | ExtractedClass          | EClass                     |
+| Interface                 | ExtractedInterface      | EClass                     |
+| Enum                      | ExtractedEnumeration    | EEnum                      |
+| Enumeral                  | String                  | EEnumLiteral               |
+| Attribute                 | ExtractedAttribute      | EAttribute                 |
+| Method                    | ExtractedMethod         | EOperation                 |
+| Method Parameter          | ExtractedParameter      | EParameter                 |
+| Method Return Type        | ExtractedDataType       | EClassifier / EGenericType |
+| Method Throws Declaration | ExtractedDataType       | EClassifier / EGenericType |
+| Generic Type Parameter    | ExtractedTypeParameter  | ETypeParameter             |
+| Generic Type Argument     | ExtractedDataType       | EGenericType               |
+| Generic Type Bound        | ExtractedDataType       | EGenericType               |
 
 ## General Architecture
 Even though the project consists out of eight packages, the general architecture can be broken down to three parts: The project parser, the intermediate model and the metamodel generator. The parser analyzes a Java project using the JDT API and extracts all the information the implicit model of the Java code contains. With these information the parser then builds an intermediate model. The generator then uses the intermediate model to build an Ecore metamodel. The Ecore metamodel is build as a tree structure out of EObjects, with a root package as container of all the elements of the metamodel. The generator also has the ability to save the generated Ecore metamodel as an Ecore file. For this process, there are several different saving strategies available.
