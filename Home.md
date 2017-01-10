@@ -7,9 +7,16 @@ The project can be used in two different ways. One can use the project as an Ecl
 
 2. When working with the class `EcoreMetamodelExtraction` directly, it offers three simple methods to work with. The method `getProperties()` grants access to the instance of the class ExtractionProperties, which allows to configure the extraction process programmatically (see [Properties](https://github.com/tsaglam/EcoreMetamodelExtraction/wiki/5.-Properties)). This can also be done through editing the properties file before running the program. With the methods `extractFrom()` and `extractAndSaveFrom()` the metamodel extraction is started for a given `IProject`.
 
-## Extraction Table
-The extraction of different elements of the language Java is depicted in the extraction table. The left column contains the Java elements that get extracted. The middle column contains the elements which are used to represent the extracted elements in the internal intermediate model. The right column contains the Ecore elements which are generated from the intermediate model.
+## The Extraction
+The theoretical approach to the extraction is to find a mapping between the elements of the implicit model of the language Java and the elements of the Ecore metametamodel.
+Both models are very similar but not identical. That means Ecore metametamodel cannot be used to represent Java code hundred percent syntactically correct. Some features from the language Java cannot be extracted at all. Other features can be extracted under certain conditions.
 
+This program extracts packages with their hierarchy, interfaces, classes, enumerations with their enumerals, inheritance and realization relations, attributes, methods with their parameters, return types and throws declarations, generic types with their type parameters, generic arguments and wildcard types.
+
+To further understand how the project extracts Ecore metamodels from Java code, you have to look at the extraction table.
+It depicts the mapping between different elements of the language Java and their relating Ecore elements.  The left column contains the Java elements. The right column contains the Ecore elements which are generated from the extracted features. The middle column shows another set of elements. These are the relating elements of the intermediate model. The intermediate model is an internal model which is used for the extraction. That means the project maps from Java elements to intermediate model elements and from intermediate model elements to Ecore elements.
+
+### Extraction Table:
 | Java model (implicit)     | Intermediate Model      | Ecore Metametamodel        |
 | ------------------------- | ----------------------- | -------------------------- |
 | Package                   | ExtractedPackage        | EPackage                   |
