@@ -9,7 +9,7 @@ The project can be used in two different ways. One can use the project as an Ecl
 
 ## The Extraction
 The theoretical approach to the extraction is to find a mapping between the elements of the implicit model of the language Java and the elements of the Ecore metametamodel.
-Both models are very similar but not identical. That means Ecore metametamodel cannot be used to represent Java code hundred percent syntactically correct. Some features from the language Java cannot be extracted at all. Other features can be extracted under certain conditions.
+Both models are very similar but not identical. That means Ecore metametamodel cannot be used to represent Java code hundred percent syntactically correct. Some features from the language Java cannot be extracted at all. Other features can be extracted under certain conditions. For a more detailed description about the differences see the page [Model Differences](https://github.com/tsaglam/EcoreMetamodelExtraction/wiki/0.-Model-Differences).
 
 This program extracts packages with their hierarchy, interfaces, classes, enumerations with their enumerals, inheritance and realization relations, attributes, methods with their parameters, return types and throws declarations, generic types with their type parameters, generic arguments and wildcard types.
 
