@@ -17,19 +17,19 @@ To further understand how the project extracts Ecore metamodels from Java code, 
 It depicts the mapping between different elements of the language Java and their relating Ecore elements.  The left column contains the Java elements. The right column contains the Ecore elements which are generated from the extracted features. The middle column shows another set of elements. These are the relating elements of the intermediate model. The intermediate model is an internal model which is used for the extraction. That means the project maps from Java elements to intermediate model elements and from intermediate model elements to Ecore elements.
 
 ### Extraction Table:
-| Java model (implicit)     | Intermediate Model      | Ecore Metametamodel        |
-| ------------------------- | ----------------------- | -------------------------- |
-| Package                   | ExtractedPackage        | EPackage                   |
-| Type                      | ExtractedType           | EClassifier                |
-| Class                     | ExtractedClass          | EClass                     |
-| Interface                 | ExtractedInterface      | EClass                     |
-| Enum                      | ExtractedEnumeration    | EEnum                      |
-| Enumeral                  | String                  | EEnumLiteral               |
-| Attribute                 | ExtractedAttribute      | EAttribute                 |
-| Method                    | ExtractedMethod         | EOperation                 |
-| Method Parameter          | ExtractedParameter      | EParameter                 |
-| Method Return Type        | ExtractedDataType       | EClassifier / EGenericType |
-| Method Throws Declaration | ExtractedDataType       | EClassifier / EGenericType |
+| Java model (implicit)     | Intermediate Model      | Ecore Metametamodel                           |
+| ------------------------- | ----------------------- | --------------------------------------------- |
+| Package                   | ExtractedPackage        | EPackage                                      |
+| Type                      | ExtractedType           | EClassifier                                   |
+| Class                     | ExtractedClass          | EClass                                        |
+| Interface                 | ExtractedInterface      | EClass                                        |
+| Enum                      | ExtractedEnumeration    | EEnum                                         |
+| Enumeral                  | String                  | EEnumLiteral                                  |
+| Attribute                 | ExtractedAttribute      | EStructuralFeature (EAttribute or EReference) |
+| Method                    | ExtractedMethod         | EOperation                                    |
+| Method Parameter          | ExtractedParameter      | EParameter                                    |
+| Method Return Type        | ExtractedDataType       | EClassifier / EGenericType                    |
+| Method Throws Declaration | ExtractedDataType       | EClassifier / EGenericType                    |
 | Generic Type Parameter    | ExtractedTypeParameter  | ETypeParameter             |
 | Generic Type Argument     | ExtractedDataType       | EGenericType               |
 | Generic Type Bound        | ExtractedDataType       | EGenericType               |
