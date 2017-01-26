@@ -3,9 +3,11 @@ _This wiki contains three kind of information: How to use the project, how to wo
 ## Basic Use
 The project can be used in two different ways. One can use the project as an Eclipse Plugin through the `MainHandler` class, or address directly the main class `EcoreMetamodelExtraction`.
 
-1. When using it as a plugin, a simple dialog allows choosing a Java project which is then used to extract a metamodel. The metamodel is saved with the saving strategy specified in the properties file. To use the project this way, run the project as Eclipse Application.
+1. When using it as a plugin, a simple dialog allows choosing a Java project which is then used to extract a metamodel. The extraction is executed with the constraints of the user properties file. To use the project this way, run the project as Eclipse Application. The menu EME in the menu bar allows choosing three options: Plain extraction of a metamodel without saving (only logger output), extraction of a metamodel followed by saving it into a file according to the selected saving strategy and the extraction combined with code generation. In this case a metamodel is extracted and saved. Then, a  GenModel is generated and used to generate model code.
 
 2. When working with the class `EcoreMetamodelExtraction` directly, it offers four simple methods to work with. The method `getProperties()` grants access to the instance of the class ExtractionProperties, which allows to configure the extraction process programmatically (see [Properties](https://github.com/tsaglam/EcoreMetamodelExtraction/wiki/5.-Properties)). This can also be done through editing the properties file before running the program. With the methods `extractFrom()` and `extractAndSaveFrom()` the metamodel extraction is started for a given `IProject`. `extractAndGenerateFrom()` also starts the metamodel extraction, but also creates a GenModel and generates the model code of the extracted metamodel.
+
+For demo purposes the repository [EME-TestProject](https://github.com/tsaglam/EME-TestProject) can be used. It is a simple Java project containing code that allows to test the extraction of the different supported features.
 
 ## The Extraction
 The theoretical approach to the extraction is to find a mapping between the elements of the implicit model of the language Java and the elements of the Ecore metametamodel.
