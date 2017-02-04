@@ -26,7 +26,7 @@ It depicts the mapping between different elements of the language Java and their
 | Class                     | ExtractedClass          | EClass                                       |
 | Interface                 | ExtractedInterface      | EClass                                       |
 | Enum                      | ExtractedEnumeration    | EEnum                                        |
-| Enumeral                  | String                  | EEnumLiteral                                 |
+| Enumeral                  | ExtractedEnumeral       | EEnumLiteral                                 |
 | Attribute                 | ExtractedAttribute      | EStructuralFeature (EAttribute / EReference) |
 | Method                    | ExtractedMethod         | EOperation                                   |
 | Method Parameter          | ExtractedParameter      | EParameter                                   |
@@ -35,6 +35,7 @@ It depicts the mapping between different elements of the language Java and their
 | Generic Type Parameter    | ExtractedTypeParameter  | ETypeParameter                               |
 | Generic Type Argument     | ExtractedDataType       | EGenericType                                 |
 | Generic Type Bound        | ExtractedDataType       | EGenericType                                 |
+| Super Type Reference      | ExtractedDataType       | EClass & EGenericType                        |
 
 ## General Architecture
 Even though the project consists out of nine packages, the general architecture can be broken down to three parts: The project parser, the intermediate model and the metamodel generator. The parser analyzes a Java project using the JDT API and extracts all the information the implicit model of the Java code contains. With these information the parser then builds an intermediate model. The generator then uses the intermediate model to build an Ecore metamodel. The Ecore metamodel is build as a tree structure out of EObjects, with a root package as container of all the elements of the metamodel. The generator also has the ability to save the generated Ecore metamodel as an Ecore file. For this process, there are several different saving strategies available.
