@@ -7,7 +7,7 @@ The project can be used in two different ways. One can use the project as an Ecl
 
 2. When working with the class `EcoreMetamodelExtraction` directly, it offers four simple methods to work with. The method `getProperties()` grants access to the instance of the class ExtractionProperties, which allows to configure the extraction process programmatically (see [Properties](https://github.com/tsaglam/EcoreMetamodelExtraction/wiki/5.-Properties)). This can also be done through editing the properties file before running the program. With the methods `extractFrom()` and `extractAndSaveFrom()` the metamodel extraction is started for a given `IProject`. `extractAndGenerateFrom()` also starts the metamodel extraction, but also creates a GenModel and generates the model code of the extracted metamodel.
 
-For demo purposes the repository [EME-TestProject](https://github.com/tsaglam/EME-TestProject) can be used. It is a simple Java project containing code that allows to test the extraction of the different supported features.
+For demo purposes the repository [EME-TestProject](https://github.com/tsaglam/EME-TestProject) can be used. It is a simple Java project containing code that allows to test the extraction of the different supported features. See the project [README](https://github.com/tsaglam/EcoreMetamodelExtraction/blob/master/README.md) for installation hints.
 
 ## The Extraction
 The theoretical approach to the extraction is to find a mapping between the elements of the implicit model of the language Java and the elements of the Ecore meta-metamodel.
