@@ -41,7 +41,7 @@ It depicts the mapping between different elements of the language Java and their
 Even though the project consists out of ten packages, the general architecture can be broken down to three parts: The project extractor, the intermediate model and the metamodel generator. The extractor analyzes a Java project using the JDT API and extracts all the information the implicit model of the Java code contains. With these information the extractor then builds an intermediate model. The generator then uses the intermediate model to build an Ecore metamodel. The Ecore metamodel is build as a tree structure out of EObjects, with a root package as container of all the elements of the metamodel. The generator also has the ability to save the generated Ecore metamodel as an Ecore file. For this process, there are several different saving strategies available.
 
 The whole extraction process is depicted in the following diagram:
-![EME process flow](https://www.lucidchart.com/publicSegments/view/f0014745-78b3-433a-8a1f-8489467035f0/image.png)
+![EME process flow](https://www.lucidchart.com/publicSegments/view/d560534b-7d0d-40ef-952a-c479237b46ac/image.png)
 
 ## Package structure
 The projects main package `eme` contains five subpackages: `eme.extractor`, `eme.model`, `eme.generator`, `eme.properties` and `eme.handlers`. The packages `eme.extractor`, `eme.model` and `eme.generator` contain the three key components which were explained before. The `eme.properties` package contains the classes for the management of the properties file. The package `eme.handler` contains the main handler, which allows using the project as a plugin for the Eclipse IDE and offers a simple dialog for choosing an input project.
