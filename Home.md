@@ -29,28 +29,28 @@ It depicts the mapping between different elements of the language Java and their
 | Enumeral                  | ExtractedEnumeral       | EEnumLiteral                                 |
 | Attribute                 | ExtractedAttribute      | EStructuralFeature (EAttribute / EReference) |
 | Method                    | ExtractedMethod         | EOperation                                   |
-| Method Parameter          | ExtractedParameter      | EParameter                                   |
+| Method Parameter          | ExtractedParameter      | EParameter                                   |
 | Method Return Type        | ExtractedDataType       | EClassifier / EGenericType                   |
 | Method Throws Declaration | ExtractedDataType       | EClassifier / EGenericType                   |
 | Generic Type Parameter    | ExtractedTypeParameter  | ETypeParameter                               |
 | Generic Type Argument     | ExtractedDataType       | EGenericType                                 |
-| Generic Type Bound        | ExtractedDataType       | EGenericType                                 |
+| Generic Type Bound        | ExtractedDataType       | EGenericType                                 |
 | Super Type Reference      | ExtractedDataType       | EClass & EGenericType                        |
 
 ## General Architecture
-Even though the project consists out of ten packages, the general architecture can be broken down to three parts: The project parser, the intermediate model and the metamodel generator. The parser analyzes a Java project using the JDT API and extracts all the information the implicit model of the Java code contains. With these information the parser then builds an intermediate model. The generator then uses the intermediate model to build an Ecore metamodel. The Ecore metamodel is build as a tree structure out of EObjects, with a root package as container of all the elements of the metamodel. The generator also has the ability to save the generated Ecore metamodel as an Ecore file. For this process, there are several different saving strategies available.
+Even though the project consists out of ten packages, the general architecture can be broken down to three parts: The project extractor, the intermediate model and the metamodel generator. The extractor analyzes a Java project using the JDT API and extracts all the information the implicit model of the Java code contains. With these information the extractor then builds an intermediate model. The generator then uses the intermediate model to build an Ecore metamodel. The Ecore metamodel is build as a tree structure out of EObjects, with a root package as container of all the elements of the metamodel. The generator also has the ability to save the generated Ecore metamodel as an Ecore file. For this process, there are several different saving strategies available.
 
 The whole extraction process is depicted in the following diagram:
 ![EME process flow](https://www.lucidchart.com/publicSegments/view/f0014745-78b3-433a-8a1f-8489467035f0/image.png)
 
 ## Package structure
-The projects main package `eme` contains five subpackages: `eme.parser`, `eme.model`, `eme.generator`, `eme.properties` and `eme.handlers`. The packages `eme.parser`, `eme.model` and `eme.generator` contain the three key components which were explained before. The `eme.properties` package contains the classes for the management of the properties file. The package `eme.handler` contains the main handler, which allows using the project as a plugin for the Eclipse IDE and offers a simple dialog for choosing an input project.
+The projects main package `eme` contains five subpackages: `eme.extractor`, `eme.model`, `eme.generator`, `eme.properties` and `eme.handlers`. The packages `eme.extractor`, `eme.model` and `eme.generator` contain the three key components which were explained before. The `eme.properties` package contains the classes for the management of the properties file. The package `eme.handler` contains the main handler, which allows using the project as a plugin for the Eclipse IDE and offers a simple dialog for choosing an input project.
 
 To understand the different parts of the project, see the following pages: 
 
 1. [Intermediate Model](https://github.com/tsaglam/EcoreMetamodelExtraction/wiki/1.-Intermediate-Model)
 
-2. [Java Project Parser](https://github.com/tsaglam/EcoreMetamodelExtraction/wiki/2.-Parser)
+2. [Java Project Extractor](https://github.com/tsaglam/EcoreMetamodelExtraction/wiki/2.-Extractor)
 
 3. [Ecore Metamodel Generator](https://github.com/tsaglam/EcoreMetamodelExtraction/wiki/3.-Generator)
 
