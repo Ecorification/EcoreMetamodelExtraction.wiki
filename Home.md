@@ -57,5 +57,3 @@ To understand the different parts of the project, see the following pages:
 4. [Saving Strategies](https://github.com/tsaglam/EcoreMetamodelExtraction/wiki/4.-Saving)
 
 5. [Extraction Properties](https://github.com/tsaglam/EcoreMetamodelExtraction/wiki/5.-Properties)
-
-5. [Code Generation](https://github.com/tsaglam/EcoreMetamodelExtraction/wiki/6.-CodeGen)
