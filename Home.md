@@ -13,7 +13,7 @@ For demo purposes, the repository [EME-TestProject](https://github.com/tsaglam/E
 
 ## The Extraction
 The theoretical approach to the extraction is to find a mapping between the elements of the implicit model of the language Java and the elements of the Ecore meta-metamodel.
-Both models are very similar but not identical. That means Ecore meta-metamodel cannot be used to represent Java code hundred percent syntactically correct. Some features from the language Java cannot be extracted at all. Other features can be extracted under certain conditions. For a more detailed description of the differences see the page [Model Differences](https://github.com/tsaglam/EcoreMetamodelExtraction/wiki/0.-Model-Differences).
+Both models are very similar in many ways, but they are not identical. That means the Ecore meta-metamodel cannot be used to represent Java code perfectly. As a result, some features can only be extracted under certain conditions, while other features cannot be extracted from the language Java at all. For a more detailed description of the differences see the page [Model Differences](https://github.com/tsaglam/EcoreMetamodelExtraction/wiki/0.-Model-Differences).
 
 This program extracts packages with their hierarchy, interfaces, classes, enumerations with their enumerals, inheritance and realization relations, attributes, methods with their parameters, return types and throws declarations, generic types with their type parameters, generic arguments, and wildcard types.
 
@@ -40,7 +40,7 @@ It depicts the mapping between different elements of the language Java and their
 | Super Type Reference | ExtractedDataType | EClass & EGenericType |
 
 ## General Architecture
-Even though the project consists out of ten packages, the general architecture can be broken down to three parts: The project extractor, the intermediate model and the metamodel generator. The extractor analyzes a Java project using the JDT API and extracts all the information the implicit model of the Java code contains. With these information the extractor then builds an intermediate model. The generator then uses the intermediate model to build an Ecore metamodel. The Ecore metamodel is build as a tree structure out of EObjects, with a root package as a container of all the elements of the metamodel. The generator also has the ability to save the generated Ecore metamodel as an Ecore file. For this process, there are several different saving strategies available.
+Even though the project consists out of ten packages, the general architecture can be broken down into three parts: The project extractor, the intermediate model, and the metamodel generator. The extractor analyzes a Java project using the JDT API and extracts all the information the implicit model of the Java code contains. With this information, the extractor then builds an intermediate model. The generator then uses the intermediate model to build an Ecore metamodel. The Ecore metamodel is built as a tree structure out of EObjects, with a root package as a container of all the elements of the metamodel. The generator also has the ability to save the generated Ecore metamodel as an Ecore file. For this process, there are several different saving strategies available.
 
 The whole extraction process is depicted in the following diagram:
 ![EME process flow](https://www.lucidchart.com/publicSegments/view/292b876b-cd0f-4261-acb5-aef764f04e1b/image.png)
