@@ -1,5 +1,5 @@
 _This wiki contains three kinds of information: How to use the project, how to work with the source code of the project and general information about the architecture and the internal processes._
-_The Ecore metamodel extraction was originally developed as a part of a bachelors' thesis. The thesis is accessible at [KITopen](https://publikationen.bibliothek.kit.edu/1000070341)._
+_The Ecore metamodel extraction was originally developed as a part of a bachelor's thesis. The thesis is accessible at [KITopen](https://publikationen.bibliothek.kit.edu/1000070341)._
 _The Ecore metamodel extraction is used in the project [JavaCodeEcorification](https://github.com/tsaglam/JavaCodeEcorification)._
 
 ## Basic Use
