@@ -60,3 +60,5 @@ To understand the different parts of the project, see the following pages:
 4. [Saving Strategies](https://github.com/tsaglam/EcoreMetamodelExtraction/wiki/4.-Saving)
 
 5. [Extraction Properties](https://github.com/tsaglam/EcoreMetamodelExtraction/wiki/5.-Properties)
+
+6. [Multiplicities](https://github.com/tsaglam/EcoreMetamodelExtraction/wiki/6.-Multiplicities)
