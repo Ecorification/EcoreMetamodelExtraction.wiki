@@ -3,11 +3,11 @@ _This wiki contains three kinds of information: How to use the project, how to w
 _The Ecore metamodel extraction is used in the project [JavaCodeEcorification](https://github.com/tsaglam/JavaCodeEcorification)._
 
 ## Basic Use
-The project can be used in two different ways. One can use the project as an Eclipse Plugin through the `MainHandler` class, or address the main class 'EcoreMetamodelExtraction directly`.
+The project can be used in two different ways. One can use the project as an Eclipse Plugin through the `MainHandler` class, or address the main class 'EcoreMetamodelExtraction' directly.
 
-1. When using it as a plugin, a simple dialog allows choosing a Java project which is then used to extract a metamodel. The extraction is executed with the constraints of the user properties file. To use the project this way, run the project as Eclipse Application. The menu EME in the menu bar allows choosing two options: Plain extraction of a metamodel without saving (only logger output) and extraction of a metamodel followed by saving it into a file according to the selected saving strategy.
+1. When using it as a plugin, projects can be selected for the extraction via the package explorer context menu or the EME button at the toolbar. The extraction is executed with the constraints of the user properties file. To use the project this way, run the project as Eclipse Application. The extracted Ecore metamodel is saved according the selected saving strategy.
 
-2. When working with the class `EcoreMetamodelExtraction` directly, it offers three simple methods to work with. The method `getProperties()` grants access to the instance of the class ExtractionProperties, which allows configuring the extraction process programmatically (see [Properties](https://github.com/tsaglam/EcoreMetamodelExtraction/wiki/5.-Properties)). This can also be done by editing the properties file before running the program. With the methods `extractFrom()` and `extractAndSaveFrom()` the metamodel extraction is started for a given `IProject`.
+2. When working with the class `EcoreMetamodelExtraction` directly, it offers two simple methods to work with. The method `getProperties()` grants access to the instance of the class ExtractionProperties, which allows configuring the extraction process programmatically (see [Properties](https://github.com/tsaglam/EcoreMetamodelExtraction/wiki/5.-Properties)). This can also be done by editing the properties file before running the program. With the method `extract()` the metamodel extraction is started for a given `IProject`.
 
 For demo purposes, the repository [EME-TestProject](https://github.com/tsaglam/EME-TestProject) can be used. It is a simple Java project containing code that allows testing the extraction of the different supported features. See the project [README](https://github.com/tsaglam/EcoreMetamodelExtraction/blob/master/README.md) for installation hints.
 
@@ -19,7 +19,7 @@ Both models are very similar in many ways, but they are not identical. That mean
 This program extracts packages with their hierarchy, interfaces, classes, enumerations with their enumerals, inheritance and realization relations, attributes, methods with their parameters, return types and throws declarations, generic types with their type parameters, generic arguments, and wildcard types.
 
 To further understand how the project extracts Ecore metamodels from Java code, you have to look at the extraction table.
-It depicts the mapping between different elements of the language Java and their relating Ecore elements. The left column contains the Java elements. The right column contains the Ecore elements which are generated from the extracted features. The middle column shows another set of elements. These are the relating elements of the intermediate model. The intermediate model is an internal model which is used for the extraction. That means the project maps from Java elements to intermediate model elements and intermediate model elements to Ecore elements.
+It depicts the mapping between different elements of the language Java and their relating Ecore elements. The left column contains the Java elements. The right column contains the Ecore elements which are generated from the extracted features. The middle column shows another set of elements. These are the relating elements of the intermediate model. The intermediate model is an internal model which is used for the extraction. That means we internally map from Java elements to intermediate model elements and intermediate model elements to Ecore elements.
 
 ### Extraction Table:
 | Java Model (implicit) | Intermediate Model | Ecore Meta-Metamodel |
@@ -30,7 +30,7 @@ It depicts the mapping between different elements of the language Java and their
 | Interface | ExtractedInterface | EClass |
 | Enum | ExtractedEnumeration | EEnum |
 | Enumeral | ExtractedEnumeral | EEnumLiteral |
-| Attribute | ExtractedAttribute | EStructuralFeature (EAttribute / EReference) |
+| Field | ExtractedField | EStructuralFeature (EAttribute / EReference) |
 | Method | ExtractedMethod | EOperation |
 | Method Parameter | ExtractedParameter | EParameter |
 | Method Return Type | ExtractedDataType | EClassifier / EGenericType |
